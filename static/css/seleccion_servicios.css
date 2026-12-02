@@ -41,7 +41,10 @@
 .summary-total {
   font: 700 1.5rem Outfit,sans-serif;
 }
-
+#precio-total-servicios {
+  font: 700 1.15rem Outfit, sans-serif;
+  color: var(--red);
+}
 .service-card {
   display: grid;
   grid-template-columns: 65px minmax(0,1fr) auto;
@@ -70,6 +73,23 @@
 .service-card p {
   margin: 0;
   font-size: .83rem;
+}
+.service-prices {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 10px;
+}
+.service-unit-price {
+  color: var(--text);
+  font-size: .95rem;
+}
+.service-subtotal {
+  color: var(--muted);
+  font-size: .85rem;
+}
+.service-subtotal strong {
+  color: var(--text);
 }
 .service-control {
   display: flex;

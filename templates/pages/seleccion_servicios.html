@@ -83,9 +83,15 @@
                                         {{ servicio.descripcion or 'Servicio adicional de Cine Paradiso.' }}
                                     </p>
 
-                                    <strong>
-                                        {{ servicio.precio | pesos }}
-                                    </strong>
+                                    <div class="service-prices">
+                                        <strong class="service-unit-price">
+                                            {{ servicio.precio | pesos }} c/u
+                                        </strong>
+
+                                        <span class="service-subtotal">
+                                            Subtotal: <strong data-subtotal>$0</strong>
+                                        </span>
+                                    </div>
                                 </div>
 
                                 <div class="service-control">
@@ -96,6 +102,7 @@
                                         value="0"
                                         min="0"
                                         max="10"
+                                        data-precio="{{ servicio.precio }}"
                                         aria-label="Cantidad de {{ servicio.nombre }}"
                                     >
                                 </div>
@@ -135,6 +142,11 @@
                 <div class="summary-line">
                     <span>Unidades de servicios</span>
                     <strong id="total-servicios">0</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Total de servicios</span>
+                    <strong id="precio-total-servicios">$0</strong>
                 </div>
 
                 <p class="notice">
