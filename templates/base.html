@@ -85,17 +85,6 @@
 
   {% block scripts %}{% endblock %}
 
-  <script>
-    // Cerrar dropdown del admin al tocar fuera (móvil)
-    (function() {
-      var dropdown = document.querySelector('.admin-dropdown');
-      if (!dropdown) return;
-      document.addEventListener('click', function(e) {
-        if (dropdown.open && !dropdown.contains(e.target)) {
-          dropdown.open = false;
-        }
-      });
-    })();
-  </script>
+  <script defer src="{{ url_for('static', filename='js/menu_admin.js') }}"></script>
 </body>
 </html>
